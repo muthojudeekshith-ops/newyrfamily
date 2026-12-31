@@ -28,7 +28,7 @@ document.getElementById("submitPassword").onclick = () => {
 
 function getNewYear() {
   const now = new Date();
-  let year = now.getFullYear() + 1;
+  let year = now.getFullYear() + 0;
   if (year > 2040) year = 2040;
   return year;
 }
